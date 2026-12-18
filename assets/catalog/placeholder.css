@@ -1,0 +1,149 @@
+/* ==========================================================================
+   Placeholder clips untuk 12 style baru (diambil dari styles-catalog).
+   Sumber: assets/catalog/css/main.css (layer motifs + keyframes).
+   Hanya bagian placeholder yang dipakai; layout halaman tetap milik styles.html.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  font-style: normal;
+  font-weight: 200 800;
+  font-stretch: 75% 100%;
+  font-display: swap;
+  src: url("fonts/bricolage-grotesque-latin-standard-normal.woff2") format("woff2");
+}
+
+.shot { position: relative; }
+
+.shot .ph {
+  position: absolute;
+  inset: 0;
+  --ease: cubic-bezier(.2, .7, .1, 1);
+  font-family: "Bricolage Grotesque", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  filter: grayscale(.9) contrast(.94) brightness(1.02);
+  transition: filter .7s var(--ease);
+}
+.card.is-playing .shot .ph { filter: none; }
+
+.ph {
+  --c-fg: hsl(var(--h) 52% 17%);
+  --c-a:  hsl(calc(var(--h) + 10) 88% 54%);
+  --c-b:  hsl(calc(var(--h) - 26) 92% 70%);
+  --c-c:  hsl(calc(var(--h) + 38) 70% 38%);
+  --c-w:  hsl(var(--h) 100% 97%);
+  container-type: inline-size;
+  overflow: hidden;
+  background: linear-gradient(172deg, hsl(var(--h) 78% 92%) 0%, hsl(calc(var(--h) + 26) 72% 82%) 100%);
+}
+.ph svg { display: block; width: 100%; height: 100%; }
+.ph .f  { fill: var(--c-fg); }
+.ph .fa { fill: var(--c-a); }
+.ph .fb { fill: var(--c-b); }
+.ph .fc { fill: var(--c-c); }
+.ph .fw { fill: var(--c-w); }
+
+/* orbit */
+.ph .ring circle { fill: none; stroke: var(--c-fg); stroke-width: .5; opacity: .35; }
+.ph .spin { transform-origin: 45px 80px; animation: spin calc(var(--dur) / var(--d, 1)) linear infinite; animation-direction: var(--dir, normal); }
+.ph .core { transform-box: fill-box; transform-origin: center; animation: beat var(--dur) ease-in-out infinite; }
+
+/* gelombang */
+.ph .wv { animation: drift calc(var(--dur) / var(--d, 1)) linear infinite; animation-direction: var(--dir, normal); }
+.ph-gelombang .sun { animation: bob var(--dur) ease-in-out infinite; }
+
+/* riak */
+.ph .rp { fill: none; stroke-width: 1.6; vector-effect: non-scaling-stroke; transform-origin: 45px 80px;
+  animation: ripple var(--dur) cubic-bezier(.2, .6, .3, 1) infinite; animation-delay: calc(var(--dur) * var(--j, 0) / -4); }
+.ph .s0 { stroke: var(--c-fg); }
+.ph .sa { stroke: var(--c-a); }
+
+/* titik */
+.ph .dt { transform-box: fill-box; transform-origin: center; animation: pulse var(--dur) ease-in-out infinite;
+  animation-delay: calc(var(--dur) * var(--d, 0) / -17); }
+
+/* gunung */
+.ph-gunung .sun { animation: rise var(--dur) ease-in-out infinite; }
+.ph .cloud rect { fill: #fff; opacity: .85; }
+.ph .cloud { animation: pass var(--dur) linear infinite; animation-delay: calc(var(--dur) * var(--o, 0)); }
+
+/* garis tunggal */
+.ph .ln { fill: none; stroke: var(--c-fg); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round;
+  stroke-dasharray: 1 1; animation: draw var(--dur) ease-in-out infinite; }
+.ph .ghost { stroke-dasharray: none; opacity: .14; animation: none; }
+
+/* kelopak */
+.ph .turn { transform-origin: 45px 80px; animation: turn45 var(--dur) linear infinite; }
+.ph .breathe { transform-origin: 45px 80px; animation: breathe var(--dur) ease-in-out infinite; }
+.ph .pt { opacity: .9; mix-blend-mode: multiply; }
+
+/* batang */
+.ph .bar { transform-box: fill-box; transform-origin: 50% 100%;
+  animation: eq calc(var(--dur) / var(--m, 1)) ease-in-out infinite; animation-delay: calc(var(--dur) * var(--i, 0) / -9); }
+
+/* diagonal */
+.ph .slide { animation: slide calc(var(--dur) / 3) linear infinite; }
+.ph .ball { transform-box: fill-box; transform-origin: 50% 100%; animation: bounce var(--dur) ease-in-out infinite; }
+
+/* susun kata (jenis teks) */
+.ph-susun-kata .words { position: absolute; inset: 0; display: grid; align-content: center; padding-inline: 9cqw; }
+.ph-susun-kata .w {
+  display: block; font-size: 30cqw; line-height: .86; font-weight: 800; font-stretch: 75%; letter-spacing: -.045em;
+  color: var(--c-fg); animation: w-in var(--dur) var(--ease) infinite;
+  animation-delay: calc(var(--dur) * (var(--i, 0) * .07 - .32));
+}
+.ph-susun-kata .w:nth-child(2) { animation-name: w-in-r; }
+.ph-susun-kata .w:nth-child(3) { color: var(--c-a); }
+
+/* huruf besar (jenis teks) */
+.ph-huruf-besar .gl {
+  position: absolute; inset: 0; display: grid; place-items: center; padding-bottom: 9cqw;
+  font-size: 62cqw; line-height: 1; letter-spacing: -.07em; color: var(--c-fg);
+  animation: weight var(--dur) ease-in-out infinite; animation-delay: calc(var(--dur) * -.25);
+}
+.ph-huruf-besar .rule {
+  position: absolute; left: 10cqw; right: 10cqw; top: 79%; height: .9cqw; background: var(--c-fg);
+  transform-origin: 0 50%; animation: grow var(--dur) ease-in-out infinite; animation-delay: calc(var(--dur) * -.25);
+}
+
+/* teks berjalan (jenis teks) */
+.ph-teks-berjalan { display: grid; align-content: center; gap: 1.2cqw; }
+.ph-teks-berjalan .mq {
+  display: flex; width: max-content; white-space: pre; font-size: 19cqw; line-height: 1;
+  font-weight: 800; font-stretch: 75%; letter-spacing: -.03em; color: var(--c-fg);
+  animation: marquee calc(var(--dur) * 3 / var(--k, 1)) linear infinite; animation-delay: calc(var(--dur) * var(--r, 0) * -.6);
+}
+.ph-teks-berjalan .mq:nth-child(odd)  { --k: 1; }
+.ph-teks-berjalan .mq:nth-child(even) { --k: 2; animation-direction: reverse; }
+.ph-teks-berjalan .mq:nth-child(3n + 1) { color: transparent; -webkit-text-stroke: .45cqw var(--c-fg); }
+.ph-teks-berjalan .mq:nth-child(3n) { color: var(--c-a); }
+
+/* ----------------------------------------------------------------- keyframes */
+@keyframes spin     { to { transform: rotate(360deg); } }
+@keyframes beat     { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.18); } }
+@keyframes drift    { to { transform: translateX(45px); } }
+@keyframes bob      { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+@keyframes ripple   { 0% { transform: scale(.3); opacity: 0; } 14% { opacity: 1; } 100% { transform: scale(8); opacity: 0; } }
+@keyframes pulse    { 0%, 100% { transform: scale(.22); } 50% { transform: scale(1.55); } }
+@keyframes rise     { 0%, 100% { transform: translateY(24px); } 50% { transform: translateY(-16px); } }
+@keyframes pass     { from { transform: translateX(-80px); } to { transform: translateX(120px); } }
+@keyframes draw     { 0% { stroke-dashoffset: 1; opacity: 0; } 2% { opacity: 1; } 46%, 62% { stroke-dashoffset: 0; } 98% { opacity: 1; } 100% { stroke-dashoffset: -1; opacity: 0; } }
+@keyframes turn45   { to { transform: rotate(45deg); } }
+@keyframes breathe  { 0%, 100% { transform: scale(.8); } 50% { transform: scale(1.12); } }
+@keyframes eq       { 0%, 100% { transform: scaleY(.16); } 50% { transform: scaleY(1); } }
+@keyframes slide    { to { transform: translateX(14px); } }
+@keyframes bounce   { 0%, 100% { transform: translateY(26px) scaleY(.86); } 50% { transform: translateY(-26px) scaleY(1.04); } }
+@keyframes w-in     { 0% { transform: translateX(-125%); } 11%, 72% { transform: none; } 84%, 100% { transform: translateX(125%); } }
+@keyframes w-in-r   { 0% { transform: translateX(125%); } 11%, 72% { transform: none; } 84%, 100% { transform: translateX(-125%); } }
+@keyframes weight   { 0%, 100% { font-weight: 200; font-stretch: 75%; } 50% { font-weight: 800; font-stretch: 100%; } }
+@keyframes grow     { 0%, 100% { transform: scaleX(.2); } 50% { transform: scaleX(1); } }
+@keyframes marquee  { to { transform: translateX(-50%); } }
+@keyframes sweep    { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+.shot .ph * { animation-play-state: paused; }
+.card.is-playing .shot .ph * { animation-play-state: running; }
+
+@media (prefers-reduced-motion: reduce) {
+  .shot .ph * { animation-play-state: paused !important; }
+  .shot .ph { filter: none !important; transition: none; }
+  .ph-garis .ln { animation: none !important; stroke-dashoffset: 0; opacity: 1; }
+}
