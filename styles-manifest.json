@@ -1,0 +1,1683 @@
+{
+  "project": "Barakahraaz Reel Skill website local reproduction",
+  "source_upload": "barakahraaz-styles-clone.zip",
+  "styles_page_source": "styles.html copied from uploaded archive",
+  "style_count": 64,
+  "asset_count": {
+    "posters": 64,
+    "videos": 64
+  },
+  "styles": [
+    {
+      "id": "minimal-geometry",
+      "name": "Minimal geometry",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Shapes and one glowing ball on black.",
+      "good_for": "Good for: any abstract idea; calm",
+      "prompt": "Use the Minimal geometry style.",
+      "poster": "media/styles/p/minimal-geometry.jpg",
+      "video": "media/styles/v/minimal-geometry.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 9820,
+      "poster_sha256": "e28964c508a48944aa6e461d1ec45e3bd75c9eede56a7ddf8998c429620716ad",
+      "video_bytes": 26346,
+      "video_sha256": "808a28e746408aa5efca272e768bbb747ed1316cdc4e3dac3503f3e72f6794e6",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "hand-drawn",
+      "name": "Hand-drawn",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Chalk writing and boiling sketches.",
+      "good_for": "Good for: personal, warm, everyday",
+      "prompt": "Use the Hand-drawn style.",
+      "poster": "media/styles/p/hand-drawn.jpg",
+      "video": "media/styles/v/hand-drawn.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 20087,
+      "poster_sha256": "708e79ca38d20b60e0675f33763686036244a6b0f7279d778b1c5fe2f5178a2e",
+      "video_bytes": 68900,
+      "video_sha256": "a7c18ff6cb768455e7cad85c817a5fab3fc1ee013a6e9438117357280b8adc38",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "cinematic",
+      "name": "Cinematic",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Layered sky, silhouettes, grain.",
+      "good_for": "Good for: the grave, the night, the unseen",
+      "prompt": "Use the Cinematic style.",
+      "poster": "media/styles/p/cinematic.jpg",
+      "video": "media/styles/v/cinematic.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 51655,
+      "poster_sha256": "5bced4b9f56c2e679c9cf642aa55cba5ec67f05c39f42bdffb0fabc436d0e5fc",
+      "video_bytes": 181235,
+      "video_sha256": "c33acc28d03a7d67c61a0874a05fbfade8d8991d3cbf02cb69c66b8b978dac7d",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "pastel-cinema",
+      "name": "Pastel cinema",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Soft pastels lit like film: shafts, haze, dust, grain.",
+      "good_for": "Good for: Qur'an stories in a place, calm reflections",
+      "prompt": "Use the Pastel cinema style.",
+      "poster": "media/styles/p/pastel-cinema.jpg",
+      "video": "media/styles/v/pastel-cinema.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 30355,
+      "poster_sha256": "4534873f09442eb97633a36e610b8b565f7371627a8fd2704c569e15cee344cf",
+      "video_bytes": 46541,
+      "video_sha256": "888530a078c7ec5deefb16b535ab86589ef49115e18eeaec834098fadc8c4c55",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "line-art-story",
+      "name": "Line-art story",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Hairline rooms, places and objects, faceless people.",
+      "good_for": "Good for: daily acts, two ways of living, stories set in a place",
+      "prompt": "Use the Line-art story style.",
+      "poster": "media/styles/p/line-art-story.jpg",
+      "video": "media/styles/v/line-art-story.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 18081,
+      "poster_sha256": "4cbda47da9fbdc93a018a173dde990763749a0bf3c21be9d17c9ae296e68e0d5",
+      "video_bytes": 31859,
+      "video_sha256": "430938112303f79e7240174b84bde6ec9ef99dd8902f11fdc0bc06bc9e9ed49c",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "ember-room",
+      "name": "Ember light",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Faceless figures of glowing light in a real 3D world; the figure lights the ground around it.",
+      "good_for": "Good for: a night journey, one lit figure among dim ones, a companion story in any place",
+      "prompt": "Use the Ember light style.",
+      "poster": "media/styles/p/ember-room.jpg",
+      "video": "media/styles/v/ember-room.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 27559,
+      "poster_sha256": "168488f4de2eb0cc38eb5d27c1e70cbb68eb6fcc3d42a23b33d289513cbffec2",
+      "video_bytes": 109049,
+      "video_sha256": "d0e2abcb882a09289e370ee052c0eb3d28b814191b79723fdb17d6d43f152ff5",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "lamp-ink",
+      "name": "Lamp ink",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Hand-inked worlds that boil at 8 fps, light from a visible source, gouache and paper grain, handwritten words in the world.",
+      "good_for": "Good for: a desert at dusk, a town at night, a personal moment, hand-lettered numbers",
+      "prompt": "Use the Lamp ink style.",
+      "poster": "media/styles/p/lamp-ink.jpg",
+      "video": "media/styles/v/lamp-ink.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 32908,
+      "poster_sha256": "0a11d3b9b5e1acd5fb9a53e5c8348a4c441533ca4f2e90ef10e2c6ebdb06e694",
+      "video_bytes": 93270,
+      "video_sha256": "ae4a0cebce0f4811d90bf5690aa611de2a0b93036e7de219391d02f0f2668ab0",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "iso-night",
+      "name": "Iso night",
+      "kind": "pic",
+      "tags": [
+        "Picture style",
+        "Still being tuned"
+      ],
+      "description": "A true isometric night room on a floating slab, solid walls, moonlight, one amber lamp, labels lying flat on the floor.",
+      "good_for": "Good for: one place seen whole, light that changes, a model-on-a-table world",
+      "prompt": "Use the Iso night style.",
+      "poster": "media/styles/p/iso-night.jpg",
+      "video": "media/styles/v/iso-night.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 24817,
+      "poster_sha256": "333f166568b453f398b2ce0d2bf08db8f653f25ea73ee6df8871ede1226aa4a9",
+      "video_bytes": 59049,
+      "video_sha256": "b6a6d89f538ad7a77dd708ad355f4e6335309db4015e6722b1714c5d31f3720c",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "impasto",
+      "name": "Impasto",
+      "kind": "pic",
+      "tags": [
+        "Picture style",
+        "Still being tuned"
+      ],
+      "description": "A moving oil painting laid with a palette knife, raking light, grey re-laid to colour by the knife.",
+      "good_for": "Good for: one room at one hour, a world that wakes to colour, the one coloured thing",
+      "prompt": "Use the Impasto style.",
+      "poster": "media/styles/p/impasto.jpg",
+      "video": "media/styles/v/impasto.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 46841,
+      "poster_sha256": "b9a9bafcdc32ef0621762046c89e6075ed46a0a690fe346c478f40b7981f0938",
+      "video_bytes": 128668,
+      "video_sha256": "09d00107e5e601f4bf3b3f44a742c95c6d66df61aa5e77489ce93d1bf173c0d3",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "rim-light-stick",
+      "name": "Rim-light stick",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Black stick figures with a glowing edge, lit night sets, giant face close-ups.",
+      "good_for": "Good for: parables, kindness between people, a person who changes",
+      "prompt": "Use the Rim-light stick style.",
+      "poster": "media/styles/p/rim-light-stick.jpg",
+      "video": "media/styles/v/rim-light-stick.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 28058,
+      "poster_sha256": "44c617915e0e43e9cbb05c50ac2beb26bd6a88cbccc20871d5460aed44c0ccc2",
+      "video_bytes": 92255,
+      "video_sha256": "12088364aefc37f66ab0ab1744857a3e7e55c0dc276afeed82ba8ed0140dff3e",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "paper-diorama",
+      "name": "Paper diorama",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Stacked paper cut-outs with shadows.",
+      "good_for": "Good for: nature, journeys, the prayers",
+      "prompt": "Use the Paper diorama style.",
+      "poster": "media/styles/p/paper-diorama.jpg",
+      "video": "media/styles/v/paper-diorama.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 55454,
+      "poster_sha256": "9029d1dd0a1e8beb1fb256d787e38b7c5ff45cd74d2cab2972328197608944e0",
+      "video_bytes": 132155,
+      "video_sha256": "f6a3655e075e91ce9f6e8a7575aa0d2f07e784d7a96ff16c91d2d050feb3c542",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "riso-print",
+      "name": "Riso print",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Two jittery inks, halftone on cream.",
+      "good_for": "Good for: lists, gratitude, charity",
+      "prompt": "Use the Riso print style.",
+      "poster": "media/styles/p/riso-print.jpg",
+      "video": "media/styles/v/riso-print.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 119884,
+      "poster_sha256": "f70917d7927a299677787fc139dbb21c28d59df803b33376c668d08035754476",
+      "video_bytes": 1767779,
+      "video_sha256": "9e2f6b671212309c78f90e849567d6dd652db6c810bb14fb4449f2926c5f578b",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "newsprint-collage",
+      "name": "Newsprint collage",
+      "kind": "type",
+      "tags": [
+        "Type style"
+      ],
+      "description": "Torn scraps, typewriter, ink stamps.",
+      "good_for": "Good for: hooks, warnings, myth vs truth",
+      "prompt": "Use the Newsprint collage style.",
+      "poster": "media/styles/p/newsprint-collage.jpg",
+      "video": "media/styles/v/newsprint-collage.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 76150,
+      "poster_sha256": "2e1c61a56e1e1128239099b4c8d83f2096584bd2ffffb48671633366123caee0",
+      "video_bytes": 243338,
+      "video_sha256": "13db745a0e9c66236f40a0e92bcb9b177cce8077dd4465093c85ea84433d273f",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "word-stack",
+      "name": "Word stack",
+      "kind": "type",
+      "tags": [
+        "Type style"
+      ],
+      "description": "Huge words that rise and swap.",
+      "good_for": "Good for: short sayings, du'a",
+      "prompt": "Use the Word stack style.",
+      "poster": "media/styles/p/word-stack.jpg",
+      "video": "media/styles/v/word-stack.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 11703,
+      "poster_sha256": "2557fe6ae79318949d7a0bcd9be4744c707cb9781a735ea140ebee9fad89b4f4",
+      "video_bytes": 62271,
+      "video_sha256": "f06d52cf1bb341861a69697edf7ee0a4efae2b92948f312caca1889a0c092834",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "pen-stroke-calligraphy",
+      "name": "Pen-stroke calligraphy",
+      "kind": "type",
+      "tags": [
+        "Type style"
+      ],
+      "description": "Arabic writes itself right to left.",
+      "good_for": "Good for: short Arabic text, names of Allah",
+      "prompt": "Use the Pen-stroke calligraphy style.",
+      "poster": "media/styles/p/pen-stroke-calligraphy.jpg",
+      "video": "media/styles/v/pen-stroke-calligraphy.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 31014,
+      "poster_sha256": "15e3a95b71018273cd53add4e8a925398922c0e82c911238f441895b99e612fe",
+      "video_bytes": 41593,
+      "video_sha256": "100b7359ed7eb5b7d880bb6d4f40cdbc4e3ebe742f43f45c3c5cbcb3b03c63a1",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "manuscript-page",
+      "name": "Manuscript page",
+      "kind": "type",
+      "tags": [
+        "Type style"
+      ],
+      "description": "Parchment leaf, seals, split-flap.",
+      "good_for": "Good for: direct hadith quotes",
+      "prompt": "Use the Manuscript page style.",
+      "poster": "media/styles/p/manuscript-page.jpg",
+      "video": "media/styles/v/manuscript-page.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 32723,
+      "poster_sha256": "d1753efb3f2410cd40f1c2f45fa7c6370ef3fe8fdb0407e4eaf86731c828337a",
+      "video_bytes": 56880,
+      "video_sha256": "67819ead9c6c621349965536b7d1d436f04e86cef68643c9319027be3854d976",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "compass-bloom",
+      "name": "Compass bloom",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "A star pattern built from one circle.",
+      "good_for": "Good for: tawheed, order, step lists",
+      "prompt": "Use the Compass bloom style.",
+      "poster": "media/styles/p/compass-bloom.jpg",
+      "video": "media/styles/v/compass-bloom.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 16952,
+      "poster_sha256": "d4e7680632a96289db955731f46555baabf516d93ccc63ec9ee62f7a88804df4",
+      "video_bytes": 77250,
+      "video_sha256": "fd6dbb64511d6b28d214cbca36f0f001c407230ac58e0d2c2a65a5b7ec3b0d85",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "gold-vine",
+      "name": "Gold vine",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Gold vines and an illuminated border.",
+      "good_for": "Good for: mercy, dhikr, growth of faith",
+      "prompt": "Use the Gold vine style.",
+      "poster": "media/styles/p/gold-vine.jpg",
+      "video": "media/styles/v/gold-vine.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 27565,
+      "poster_sha256": "da3346b9864a84294f809c411db0a6cac27612e6910175d7b599b56f5d802719",
+      "video_bytes": 54088,
+      "video_sha256": "789e133621131e5956f4c867ad9a3300c5e333f9cca08f6a2112f5b3aeca04c3",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "lattice-light",
+      "name": "Lattice light",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Sun through a lattice onto plaster.",
+      "good_for": "Good for: light after darkness, guidance",
+      "prompt": "Use the Lattice light style.",
+      "poster": "media/styles/p/lattice-light.jpg",
+      "video": "media/styles/v/lattice-light.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 66821,
+      "poster_sha256": "48919c0cb6fd93216d28ddc78a37d11967034433f21464035b86e3effcd32679",
+      "video_bytes": 398870,
+      "video_sha256": "75bcc559aae4468bf086df49664d34d0c872c9a2176a8c1e62d28b351aa13c72",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "dot-ledger",
+      "name": "Dot ledger",
+      "kind": "type",
+      "tags": [
+        "Type style"
+      ],
+      "description": "A grid of dots and one counter.",
+      "good_for": "Good for: any hadith with a count or days",
+      "prompt": "Use the Dot ledger style.",
+      "poster": "media/styles/p/dot-ledger.jpg",
+      "video": "media/styles/v/dot-ledger.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 40835,
+      "poster_sha256": "dff8c931accbaa3b9ad15882f0d4977fdee669d79c8aec64c0e0ef4f3ce49a92",
+      "video_bytes": 70480,
+      "video_sha256": "4a8c93c81f4933cfd92651f4ba50518f85834c6ed8435c1a86e4f39fea362493",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "flat-vector",
+      "name": "Flat vector",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Rounded flat shapes, faceless figures.",
+      "good_for": "Good for: abstract cause and effect",
+      "prompt": "Use the Flat vector style.",
+      "poster": "media/styles/p/flat-vector.jpg",
+      "video": "media/styles/v/flat-vector.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 17862,
+      "poster_sha256": "176e7a5de3a17111c6eec72368769826db8fc694ed4dbbb221a9dad10d2866df",
+      "video_bytes": 76734,
+      "video_sha256": "eb10be9814e97cacf2a2bfdcb4aa44e0f3f16bed99be64d63790ebd44bd199f4",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "blueprint",
+      "name": "Blueprint",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "A technical drawing that draws itself.",
+      "good_for": "Good for: structure, rituals in steps",
+      "prompt": "Use the Blueprint style.",
+      "poster": "media/styles/p/blueprint.jpg",
+      "video": "media/styles/v/blueprint.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 49461,
+      "poster_sha256": "5833f84ee84eada786269a075153642723970ed8b231fb1e62e008a4320fa7b0",
+      "video_bytes": 54555,
+      "video_sha256": "7fdebce4c74c864b6ea1fa440ea16a421b47cd63817e7c202e693d691a9e927d",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "ink-in-water",
+      "name": "Ink in water",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Dye blooming in a dark pool.",
+      "good_for": "Good for: something small that spreads",
+      "prompt": "Use the Ink in water style.",
+      "poster": "media/styles/p/ink-in-water.jpg",
+      "video": "media/styles/v/ink-in-water.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 30764,
+      "poster_sha256": "f9f7b3c80f1194efc8c8837b36c9831366334fc1e485a499897a41b527360312",
+      "video_bytes": 81379,
+      "video_sha256": "ddd98ec4041269cc982665b14cedd6bbcdda38843039fcf4f6d5a3baefe6b732",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "rain-and-light",
+      "name": "Rain and light",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Ripples on dark water, moving light.",
+      "good_for": "Good for: mercy, rain, prayer times",
+      "prompt": "Use the Rain and light style.",
+      "poster": "media/styles/p/rain-and-light.jpg",
+      "video": "media/styles/v/rain-and-light.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 19738,
+      "poster_sha256": "c19930e6230d14c671f4ab8ca44775475576c00d180e69b3d3cbf385fd9f46c3",
+      "video_bytes": 148118,
+      "video_sha256": "0066cc1d0edd728c5df659fb936d2902778eb6876470d1914b501557cafe4224",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "pixel-quest",
+      "name": "Pixel quest",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "8-bit screen, bars and streaks.",
+      "good_for": "Good for: streaks, a deeds list",
+      "prompt": "Use the Pixel quest style.",
+      "poster": "media/styles/p/pixel-quest.jpg",
+      "video": "media/styles/v/pixel-quest.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 26966,
+      "poster_sha256": "35d8c3779d6cf632747b08a8ab70cd7689c66ed440c81b6c64dad36a916d06b8",
+      "video_bytes": 38222,
+      "video_sha256": "ab600b516c77f3380ff8423e1fb70578d4ca7400689880d5d867116d1b85603a",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "retro-os",
+      "name": "Retro OS",
+      "kind": "type",
+      "tags": [
+        "Type style"
+      ],
+      "description": "Old desktop windows and progress bars.",
+      "good_for": "Good for: screen time, notifications vs salah",
+      "prompt": "Use the Retro OS style.",
+      "poster": "media/styles/p/retro-os.jpg",
+      "video": "media/styles/v/retro-os.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 31456,
+      "poster_sha256": "34e87a431258521159bdc19f76d6d7fd35aee65cd1dd2d86e7e01cfc657a3731",
+      "video_bytes": 54574,
+      "video_sha256": "79803cf6bb55eafe8576f0bbc8c4a06d00015e8c7cf049d56010712aa2b3116a",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "watercolour-bloom",
+      "name": "Watercolour bloom",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Paint washes bleed, flowers open, plum ink.",
+      "good_for": "Good for: mercy, hope after hardship, gentle reminders",
+      "prompt": "Use the Watercolour bloom style.",
+      "poster": "media/styles/p/watercolour-bloom.jpg",
+      "video": "media/styles/v/watercolour-bloom.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 72328,
+      "poster_sha256": "f1f61e8cc695b044c86b867a302959518a741129ff9d6d794c2912027107e47a",
+      "video_bytes": 221741,
+      "video_sha256": "531003b1f7f90237b509a091368380adaf51907cb1c36b3770217dd3e5d6eca8",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "pressed-flower-journal",
+      "name": "Pressed-flower journal",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Dotted page, washi tape, handwriting, pressed flower.",
+      "good_for": "Good for: small human stories, gentle everyday reminders",
+      "prompt": "Use the Pressed-flower journal style.",
+      "poster": "media/styles/p/pressed-flower-journal.jpg",
+      "video": "media/styles/v/pressed-flower-journal.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 82439,
+      "poster_sha256": "4fd6916c84dd816c35e275f5124290989b3cdd523d72fa48004104276859f18e",
+      "video_bytes": 126579,
+      "video_sha256": "8efbb66f3817f8d99204cb6cfeafcad6cd0da88713f2be611c4d823ebbe409c9",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "dreamy-aura",
+      "name": "Dreamy aura",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Blurred pastel blobs, glass card, serif.",
+      "good_for": "Good for: peace of heart, dhikr, states of mind",
+      "prompt": "Use the Dreamy aura style.",
+      "poster": "media/styles/p/dreamy-aura.jpg",
+      "video": "media/styles/v/dreamy-aura.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 56472,
+      "poster_sha256": "7231afb374737e96bf23246c8f9b59ce25826685449a33689bb18a5e1a6a4b8f",
+      "video_bytes": 185698,
+      "video_sha256": "88499611ad5a982e3cd03d5d5b987929ec7e72c9c5ab2c48c601417c721a6769",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "stained-glass",
+      "name": "Stained glass",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Lead-lined panes lit by a climbing sun.",
+      "good_for": "Good for: light after darkness, hardship and ease",
+      "prompt": "Use the Stained glass style.",
+      "poster": "media/styles/p/stained-glass.jpg",
+      "video": "media/styles/v/stained-glass.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 53705,
+      "poster_sha256": "1939417946dba053060292b0720420760d3fa9786647e71dcaace255ecd1c067",
+      "video_bytes": 131693,
+      "video_sha256": "7b01b22c9395c626c2c27a1520796b3920e7cee9b147c399e8e6a171499af341",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "zellige-tile",
+      "name": "Zellige tile",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Glazed star tiles click into place.",
+      "good_for": "Good for: care, craft, order, built piece by piece",
+      "prompt": "Use the Zellige tile style.",
+      "poster": "media/styles/p/zellige-tile.jpg",
+      "video": "media/styles/v/zellige-tile.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 105340,
+      "poster_sha256": "5321377a83c327e08b88852bedb1370003887aadeb5504f754a742c734c134cf",
+      "video_bytes": 456161,
+      "video_sha256": "74f3bd9c580ec40f54dbb4e188f317db877030ee91e10a0e7ea385977510f0b0",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "cyanotype",
+      "name": "Cyanotype",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Sun-printed objects, white on Prussian blue.",
+      "good_for": "Good for: remembrance, what stays, quiet light",
+      "prompt": "Use the Cyanotype style.",
+      "poster": "media/styles/p/cyanotype.jpg",
+      "video": "media/styles/v/cyanotype.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 54211,
+      "poster_sha256": "985e86c54749b7c97e74101a20464db1ca4f723a20a13ab02d355a31b9d5a315",
+      "video_bytes": 164881,
+      "video_sha256": "c0c2d093c825c852cd33424223086faffc23cfc0913d8b9da4dd108093ed5632",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "swiss-grid-poster",
+      "name": "Swiss grid poster",
+      "kind": "type",
+      "tags": [
+        "Type style"
+      ],
+      "description": "Bold sans, primary shapes locking to a grid.",
+      "good_for": "Good for: pairs and contrasts, hardship and ease",
+      "prompt": "Use the Swiss grid poster style.",
+      "poster": "media/styles/p/swiss-grid-poster.jpg",
+      "video": "media/styles/v/swiss-grid-poster.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 21614,
+      "poster_sha256": "cab7afd0c03ca1b7700e3d6a7513cecba6bf8d0ad5249df19bc972cd741d4e61",
+      "video_bytes": 32196,
+      "video_sha256": "a04a595ff3f86df6153ba6e53920f9070aef888291e18a4636cdd5a0abd35117",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "editorial-spread",
+      "name": "Editorial spread",
+      "kind": "type",
+      "tags": [
+        "Type style"
+      ],
+      "description": "Beige magazine page, Didone, page turn.",
+      "good_for": "Good for: calm reflective verses, remembrance, patience",
+      "prompt": "Use the Editorial spread style.",
+      "poster": "media/styles/p/editorial-spread.jpg",
+      "video": "media/styles/v/editorial-spread.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 30171,
+      "poster_sha256": "b502c99dcb7097229562734b722c8ea249b29ffba46f6a9de8f8f6a6061ef9be",
+      "video_bytes": 86601,
+      "video_sha256": "594037b658237628fab325ad8805347641d88f2edf9e2daf25c134bd26a99131",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "matisse-cutouts",
+      "name": "Matisse cut-outs",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Bold paper shapes snipped and dropped.",
+      "good_for": "Good for: gentle instructions, mercy, kindness",
+      "prompt": "Use the Matisse cut-outs style.",
+      "poster": "media/styles/p/matisse-cutouts.jpg",
+      "video": "media/styles/v/matisse-cutouts.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 82310,
+      "poster_sha256": "f21a08b2981d86db7a71fd6fa38bc5ad325be45f816a0f7b65c0319c9954b850",
+      "video_bytes": 209257,
+      "video_sha256": "d4c20b61df333a815ca14b369e3876c043127e51f26279d4b8810a4e72d3c848",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "lantern-night",
+      "name": "Lantern night",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Warm lantern, bokeh, moths of light.",
+      "good_for": "Good for: comfort, a small light in the dark",
+      "prompt": "Use the Lantern night style.",
+      "poster": "media/styles/p/lantern-night.jpg",
+      "video": "media/styles/v/lantern-night.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 29590,
+      "poster_sha256": "29bf1bc2b2fa8cde7f57ad02434c9d20e0dd3e1d0c975ae71c00dd50b766e1a9",
+      "video_bytes": 121107,
+      "video_sha256": "c5aeca4ad8e2b4d7f3a0e8d56f8832b218fddf05a6b46dd8e79c40bba95ac1a1",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "sumi-e-wash",
+      "name": "Sumi-e wash",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Ink on rice paper, brush washes.",
+      "good_for": "Good for: gentleness, restraint, one careful act",
+      "prompt": "Use the Sumi-e wash style.",
+      "poster": "media/styles/p/sumi-e-wash.jpg",
+      "video": "media/styles/v/sumi-e-wash.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 27227,
+      "poster_sha256": "c362efcc134909572d1bdfc566cffceddc70760d5aee31325a961d6352d2ed29",
+      "video_bytes": 45231,
+      "video_sha256": "a2239fa0d8957675b3e75dd87f06320ccee1131f405907fd10355ba6cca78aa1",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "moon-phases",
+      "name": "Moon phases",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Moon waxing, phase row, gold orbit.",
+      "good_for": "Good for: Hijri months, patience, hardship then ease",
+      "prompt": "Use the Moon phases style.",
+      "poster": "media/styles/p/moon-phases.jpg",
+      "video": "media/styles/v/moon-phases.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 28625,
+      "poster_sha256": "e7fff6ff4a8e421dfe00bacb45d10855ffccb7c83c13cdd0b0899906bbe8ec44",
+      "video_bytes": 74760,
+      "video_sha256": "d56d62640cd123fcb1dba498a504f0a3fc9c5fccc0b8207440833750dd1a07e6",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "qalam-sketch",
+      "name": "Qalam sketch",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "A reed pen sketches one scene that keeps growing.",
+      "good_for": "Good for: before and after in one place, hardship then ease",
+      "prompt": "Use the Qalam sketch style.",
+      "poster": "media/styles/p/qalam-sketch.jpg",
+      "video": "media/styles/v/qalam-sketch.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 47891,
+      "poster_sha256": "af9ea38cf542771705671c6d0b1ccaae14fed89a81a5a529b0381cf3a8873c2e",
+      "video_bytes": 100460,
+      "video_sha256": "bb56e18e23d313bff68a68400b3a40f24447395aa2df31cb5ea4a8245220d54e",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "chapter-cards",
+      "name": "Chapter cards",
+      "kind": "type",
+      "tags": [
+        "Type style"
+      ],
+      "description": "Bead thread, one card per layer, recap row.",
+      "good_for": "Good for: one thing with several meanings, \"3 signs of\"",
+      "prompt": "Use the Chapter cards style.",
+      "poster": "media/styles/p/chapter-cards.jpg",
+      "video": "media/styles/v/chapter-cards.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 15846,
+      "poster_sha256": "aff35bc6326731ef20c556fb15b3b9703398bdf941e41f38dfbb2e56a1bbeafe",
+      "video_bytes": 36122,
+      "video_sha256": "a50de8c6f072788025cde7073c7e8d87bc763e8e7bfee153e5a06ef25a3573db",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "watercolour-sketchbook",
+      "name": "Watercolour sketchbook",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Pencil under washes, pooled edges, camera pans the sheet.",
+      "good_for": "Good for: restless to calm, remembrance",
+      "prompt": "Use the Watercolour sketchbook style.",
+      "poster": "media/styles/p/watercolour-sketchbook.jpg",
+      "video": "media/styles/v/watercolour-sketchbook.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 46938,
+      "poster_sha256": "3ce07753ebd83cf3a0ee77cc2aa864c6edaaa998d90e8b17cff3f6baf6f896f3",
+      "video_bytes": 161464,
+      "video_sha256": "03790b440d0fda76c1ee58560d043655f3bf5e262b0195d5e17e6effbcd18bd4",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "chalkboard-lesson",
+      "name": "Chalkboard lesson",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Dusty chalk on green slate, eraser ghosts.",
+      "good_for": "Good for: a lesson, comparisons, small deeds",
+      "prompt": "Use the Chalkboard lesson style.",
+      "poster": "media/styles/p/chalkboard-lesson.jpg",
+      "video": "media/styles/v/chalkboard-lesson.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 63645,
+      "poster_sha256": "76734ff05436794e15f0b503ad13fd72ec4fae2ae4dc10694c9e5b26edb5f90c",
+      "video_bytes": 85558,
+      "video_sha256": "269bcca0fdebf137fc96554bb4e9df87c0d02c4e41477963aa631a044e147a50",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "napkin-sketch",
+      "name": "Napkin sketch",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Sharpie on a crumpled napkin, red circles.",
+      "good_for": "Good for: a plan vs the truth, myth vs fact",
+      "prompt": "Use the Napkin sketch style.",
+      "poster": "media/styles/p/napkin-sketch.jpg",
+      "video": "media/styles/v/napkin-sketch.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 65983,
+      "poster_sha256": "e2cc24cdc3a5ce13c1c1f00196490514bed9cc5969e0f50a06cc3e2410d04b15",
+      "video_bytes": 119877,
+      "video_sha256": "53446cd15789022d31b1662b5d7566f431cb0507ca3ab0249f59eacd1bd219b1",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "graphite-sketchbook",
+      "name": "Graphite sketchbook",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Construction lines, hatching, smudge, eraser lights.",
+      "good_for": "Good for: slow care, one careful act",
+      "prompt": "Use the Graphite sketchbook style.",
+      "poster": "media/styles/p/graphite-sketchbook.jpg",
+      "video": "media/styles/v/graphite-sketchbook.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 44552,
+      "poster_sha256": "690dd215dae0a099adccfdb1ef6516e18cb186f1aaf7c3787c20d94fed2fd77d",
+      "video_bytes": 108759,
+      "video_sha256": "3aec304bd6ea2ca22387d70b682f2e54bec59d2720f98ea9ab04a377645c31ff",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "linocut",
+      "name": "Linocut",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Carved black and red relief print, two proofs.",
+      "good_for": "Good for: strong short sayings, repetition",
+      "prompt": "Use the Linocut style.",
+      "poster": "media/styles/p/linocut.jpg",
+      "video": "media/styles/v/linocut.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 62378,
+      "poster_sha256": "5d5ad8f1dd646c5a92dc47f2133e5ede8c0ac2a4296c183c2b577eb5ad126290",
+      "video_bytes": 116511,
+      "video_sha256": "dea7f65253bde59be5e9469791956512a7d18c8522d8745a6d44aebe6e93e2e2",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "origami",
+      "name": "Origami",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Folded paper facets on a studio sweep.",
+      "good_for": "Good for: change, a flat thing given purpose",
+      "prompt": "Use the Origami style.",
+      "poster": "media/styles/p/origami.jpg",
+      "video": "media/styles/v/origami.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 37121,
+      "poster_sha256": "301c5f11ab9dec4d89f067558133b99d5617b6c750bf02b34f5b8b016fc2a561",
+      "video_bytes": 104015,
+      "video_sha256": "5048bdc3c437709e44e054e95636bdb4b1924e1be07f4a3ccd4290da0ffc1dd3",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "papercraft-kit",
+      "name": "Papercraft kit",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Printed cardstock net folds into an object on a mat.",
+      "good_for": "Good for: building, light inside, objects",
+      "prompt": "Use the Papercraft kit style.",
+      "poster": "media/styles/p/papercraft-kit.jpg",
+      "video": "media/styles/v/papercraft-kit.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 49080,
+      "poster_sha256": "7030a0b3009a2816987a0aea5800a10e05dc10d68b4c31e05f5fac48c6edc67e",
+      "video_bytes": 177392,
+      "video_sha256": "a187bd775b483e27b2ff448a2a7a04cf31277508c290732e9df1ae0543a7e5dc",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "essay-collage",
+      "name": "Essay collage",
+      "kind": "type",
+      "tags": [
+        "Type style"
+      ],
+      "description": "Halftone prints, torn borders, clippings, highlighter.",
+      "good_for": "Good for: stories, souls and ties, history",
+      "prompt": "Use the Essay collage style.",
+      "poster": "media/styles/p/essay-collage.jpg",
+      "video": "media/styles/v/essay-collage.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 47755,
+      "poster_sha256": "e1a29e11f425406f29b021fb7f73f59fdc03d7fff6b31e4c0cd1a0cb70c05763",
+      "video_bytes": 191381,
+      "video_sha256": "4d76bd19601b694bfc3e778b18d33b7435d387a4f1bdbf1f0eb18b625fecd0f2",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "nouveau-card",
+      "name": "Nouveau card",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Gold-foil art-nouveau card on velvet (never tarot).",
+      "good_for": "Good for: one verse framed, a lamp, a flower",
+      "prompt": "Use the Nouveau card style.",
+      "poster": "media/styles/p/nouveau-card.jpg",
+      "video": "media/styles/v/nouveau-card.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 46813,
+      "poster_sha256": "7e24e36dc9000a8ac3cd4e8fb44666ec99271722de377c38b3dd0f7e7affdd17",
+      "video_bytes": 119722,
+      "video_sha256": "8648c7eacebf20b900f2af14c54afa3f47bd17e94ddc76e8c9c02f378ace919d",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "art-deco-foil",
+      "name": "Art deco foil",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Black lacquer, stamped gold, sunburst arches.",
+      "good_for": "Good for: weight, majesty, hardship and ease",
+      "prompt": "Use the Art deco foil style.",
+      "poster": "media/styles/p/art-deco-foil.jpg",
+      "video": "media/styles/v/art-deco-foil.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 63391,
+      "poster_sha256": "5a007dde0040dcd7b5c40b37e36d609b153db4801e001ebd026cc030c978c587",
+      "video_bytes": 105767,
+      "video_sha256": "69d980887cd24e83bcbcd01cedaef96454947d32778727059db76c1a3394b494",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "botanical-plate",
+      "name": "Botanical plate",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Engraved plate with watercolour tints.",
+      "good_for": "Good for: plants of the Qur'an, growth by days",
+      "prompt": "Use the Botanical plate style.",
+      "poster": "media/styles/p/botanical-plate.jpg",
+      "video": "media/styles/v/botanical-plate.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 64083,
+      "poster_sha256": "9c09b2a8be7c0210cbe38c96f9205c94b2e0f10093b91335f2a7562d5e2b215b",
+      "video_bytes": 103342,
+      "video_sha256": "55aaccd65536108e57fc291d638a08a06ec63dea079382b71c21e2a167049922",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "star-chart",
+      "name": "Star chart",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Nebula sky, gold degree ring, dotted orbits.",
+      "good_for": "Good for: souls, night, the heavens",
+      "prompt": "Use the Star chart style.",
+      "poster": "media/styles/p/star-chart.jpg",
+      "video": "media/styles/v/star-chart.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 44835,
+      "poster_sha256": "f58fbb65245ba93135d8bb240cd944d1e832cc3c826b5c2bfac391de8c7dc3c0",
+      "video_bytes": 106037,
+      "video_sha256": "031bd36f40c74efe448446a857634a67199030ec7442510c3ab4fe873cbe1f5b",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "deep-sea-glow",
+      "name": "Deep sea glow",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Black water, marine snow, living light.",
+      "good_for": "Good for: light in darkness, sinking then hope",
+      "prompt": "Use the Deep sea glow style.",
+      "poster": "media/styles/p/deep-sea-glow.jpg",
+      "video": "media/styles/v/deep-sea-glow.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 53120,
+      "poster_sha256": "f18a55ea6df1a4448673b5448de4fbbf68f95db394193543dddbd77bda6b8588",
+      "video_bytes": 212465,
+      "video_sha256": "21d7941a025ff2a1811351d9d54f33340398c1e8f55ff7d5c186f1e2aa608798",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "flow-field",
+      "name": "Flow field",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Thousands of hairlines around an unseen core.",
+      "good_for": "Good for: gentleness, order, the unseen",
+      "prompt": "Use the Flow field style.",
+      "poster": "media/styles/p/flow-field.jpg",
+      "video": "media/styles/v/flow-field.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 61847,
+      "poster_sha256": "b024b0a5aa03b812ae52becca299dca0a41008417736fdc7186a814fbbc1838b",
+      "video_bytes": 307013,
+      "video_sha256": "5feffb95742d5fc3f42778af0502f24be20f976014f35d909ce87513d097ba0a",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "ridgeline",
+      "name": "Ridgeline",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Stacked white pulse traces on black.",
+      "good_for": "Good for: the heart, remembrance, calm after racing",
+      "prompt": "Use the Ridgeline style.",
+      "poster": "media/styles/p/ridgeline.jpg",
+      "video": "media/styles/v/ridgeline.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 44070,
+      "poster_sha256": "349df28471fe378e1be8b2cbbac32f39629331fe08fd0f9dfee83da38b9b23c1",
+      "video_bytes": 230123,
+      "video_sha256": "60882ba8b343de247e6f35326cdcca3fece1bc62c1edb303cd9377b0a2992d95",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "isometric-pastel",
+      "name": "Isometric pastel",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "True 30° iso blocks.",
+      "good_for": "Good for: steps, routines, small deeds over days",
+      "prompt": "Use the Isometric pastel style.",
+      "poster": "media/styles/p/isometric-pastel.jpg",
+      "video": "media/styles/v/isometric-pastel.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 33212,
+      "poster_sha256": "d23e81d976a2c5c0c759028839ec784522f82b24b5f02b0a026dd1b7c0c38f5f",
+      "video_bytes": 87300,
+      "video_sha256": "57f3ed00b5109768bb94e3e9d86039a31eb42f7b36087946dba346a26487b1d2",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "voxel-diorama",
+      "name": "Voxel diorama",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Floating voxel island builds itself.",
+      "good_for": "Good for: a place of rest, a masjid, building",
+      "prompt": "Use the Voxel diorama style.",
+      "poster": "media/styles/p/voxel-diorama.jpg",
+      "video": "media/styles/v/voxel-diorama.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 38430,
+      "poster_sha256": "011b3be150accc050495d64d302fe8406fe122d68877a72cba80228e70172594",
+      "video_bytes": 170919,
+      "video_sha256": "49dcc182c28dcf50680c9a6df83a3fc93b780b6f442fa6ef0a86b9403351d58e",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "low-poly",
+      "name": "Low-poly",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Faceted terrain, fog, camera flies a valley.",
+      "good_for": "Good for: journeys, hardship then ease",
+      "prompt": "Use the Low-poly style.",
+      "poster": "media/styles/p/low-poly.jpg",
+      "video": "media/styles/v/low-poly.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 46559,
+      "poster_sha256": "3691a096bbfbfd536b809886021df16a1f11c8c7bf99544bf5a9b976e33b3fb3",
+      "video_bytes": 319849,
+      "video_sha256": "e9f2d36a231dbae380c8adab44cf9efc6623afc55a92dd149ba5c3aeb520241a",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "low-poly-birds",
+      "name": "Low-poly birds",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Low-poly world with posable birds, a seasonal tree, rain and snow.",
+      "good_for": "Good for: parents and children, care, seasons of life",
+      "prompt": "Use the Low-poly birds style.",
+      "poster": "media/styles/p/low-poly-birds.jpg",
+      "video": "media/styles/v/low-poly-birds.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 37161,
+      "poster_sha256": "51da74e0a0d597c61b193402a028dec64c66a56c62277bd61b2eced1130d09f6",
+      "video_bytes": 394918,
+      "video_sha256": "97127fb47b35916e182a08de864f72e72216c01b1d556f9e5624a9bf18312d02",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "frosted-glass",
+      "name": "Frosted glass",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "3D glass panes blurring orbs.",
+      "good_for": "Good for: clarity after blur, hardship and ease",
+      "prompt": "Use the Frosted glass style.",
+      "poster": "media/styles/p/frosted-glass.jpg",
+      "video": "media/styles/v/frosted-glass.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 32525,
+      "poster_sha256": "d1687c5b07d50eed5a3ee64d85d438ab4ebcdfa012b06fa4cb50f86ab8044d15",
+      "video_bytes": 121769,
+      "video_sha256": "7c52629d47e3be3d93af6831f60607cd15460dde7a9fc82894592feb91cf0fc9",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "wireframe-terrain",
+      "name": "Wireframe terrain",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Hidden-line mesh valley at night.",
+      "good_for": "Good for: journeys, consistency, the night road",
+      "prompt": "Use the Wireframe terrain style.",
+      "poster": "media/styles/p/wireframe-terrain.jpg",
+      "video": "media/styles/v/wireframe-terrain.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 57775,
+      "poster_sha256": "1a37c38126c1d1d21fc023eac81395b8e4e500624f24b0aa17d8fd83cd28519d",
+      "video_bytes": 513804,
+      "video_sha256": "df5efd1fde3f8781a1d5f2d0cd4e92da1b2cb73977c1bd2e7bd0f4be0010a350",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "growing-island",
+      "name": "Growing island",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "Pastel iso island builds itself on a clock, lights at dusk.",
+      "good_for": "Good for: small deeds that build a place, a community growing",
+      "prompt": "Use the Growing island style.",
+      "poster": "media/styles/p/growing-island.jpg",
+      "video": "media/styles/v/growing-island.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 33407,
+      "poster_sha256": "14ac65cb595d56f8e9b67828acdea56e8742f2e2b0a8d6c5f7a877e7b0721734",
+      "video_bytes": 140442,
+      "video_sha256": "98e8044658e618a79bcbeb0fee065e18fffce205b859a1b066833f3cdfc251f1",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "time-road",
+      "name": "Time road",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "One road climbs through eras, the same lamp in every window.",
+      "good_for": "Good for: the same act over years, then vs now, a life passing",
+      "prompt": "Use the Time road style.",
+      "poster": "media/styles/p/time-road.jpg",
+      "video": "media/styles/v/time-road.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 29289,
+      "poster_sha256": "08581066190868f419fb6c8ef57852256bda39ab2a942b82f9c554bdcabd0f72",
+      "video_bytes": 138248,
+      "video_sha256": "129dc3f5982f8d838848ab2815734b6d13e0ee344d216e87b4356de913b94d8c",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    },
+    {
+      "id": "one-line",
+      "name": "One line",
+      "kind": "pic",
+      "tags": [
+        "Picture style"
+      ],
+      "description": "One glowing line that never lifts, turning into the next thing.",
+      "good_for": "Good for: one thing becoming the next, one deed through a life",
+      "prompt": "Use the One line style.",
+      "poster": "media/styles/p/one-line.jpg",
+      "video": "media/styles/v/one-line.mp4",
+      "width": 360,
+      "height": 640,
+      "poster_bytes": 30447,
+      "poster_sha256": "f26e327c152026e63db1a439762daa330437451932348eb72f530a2d2ff50174",
+      "video_bytes": 116322,
+      "video_sha256": "7880d02faad3cf1ca7af336b592de9239f06e2f435524b74a7ff06c23ccff7ee",
+      "video_metadata": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "12/1",
+        "duration": "8.000000"
+      }
+    }
+  ],
+  "source_files": {
+    "styles.html_sha256": "dd92601590f4c859f427402e87703c2c11ee8d4517bfe6b323a4aa67950d4773",
+    "index.html_sha256": "d18b7df1d908d5c130d148e91a4e171e93f53e94317265de4cb314b6ed714d21",
+    "styles/index.html_sha256": "7eda1661034f2a1472917f9e0674e363b7225180903bffe8d5e26acba51958c3"
+  }
+}

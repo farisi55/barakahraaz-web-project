@@ -1,0 +1,759 @@
+<!doctype html>
+<!-- Free from @barakahraaz on Instagram. Not for sale. Built by tools/styles-gallery/build.py: edit that, not this. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Every style in the reel skill · @barakahraaz</title>
+<meta name="description" content="Watch all 64 styles of the free reel skill move, then tell Claude the one you want.">
+<meta property="og:title" content="Every style in the free reel skill">
+<meta property="og:description" content="Watch each style move. Pick one. Tell Claude its name.">
+<meta property="og:image" content="https://barakahraaz.pages.dev/media/styles/p/lantern-night.jpg">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111;--paper:#fff4e0;--yellow:#ffd23f;--pink:#ff7aa8;--blue:#5b9dff;--green:#3bceac;--orange:#ff8a3d;--b:3px solid var(--ink);--sh:5px 5px 0 var(--ink)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
+body{margin:0;background:var(--paper);color:var(--ink);font:500 17px/1.5 "Space Grotesk",system-ui,sans-serif;position:relative;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:-50%;z-index:0;pointer-events:none;opacity:.05;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='120'%3E%3Ctext x='0' y='70' font-family='Arial Black,Arial' font-weight='900' font-size='26' fill='%23111'%3E@barakahraaz%3C/text%3E%3C/svg%3E");
+  transform:rotate(-24deg)}
+main{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:22px 16px 40px;display:flex;flex-direction:column;gap:26px}
+.top{max-width:640px;display:flex;flex-direction:column;gap:18px}
+h1,h2,h3{font-family:"Archivo Black",sans-serif;font-weight:400;line-height:1.02;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(40px,10vw,64px)}
+h2{font-size:clamp(24px,6vw,30px)}
+p{margin:0}
+a{color:inherit;text-decoration-thickness:2px;text-underline-offset:3px}
+.back{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;padding:7px 14px;background:#fff;border:var(--b);box-shadow:3px 3px 0 var(--ink);font-weight:700;text-decoration:none;transform:rotate(-2deg)}
+.lead{font-size:19px;line-height:1.4}
+.lead b{background:var(--yellow);padding:0 4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.box{border:var(--b);box-shadow:var(--sh);background:#fff;padding:18px}
+.steps{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:14px;counter-reset:s}
+.steps li{display:flex;gap:12px;align-items:flex-start;counter-increment:s}
+.steps li::before{content:counter(s);flex:none;display:grid;place-items:center;width:36px;height:36px;background:var(--yellow);border:var(--b);box-shadow:2px 2px 0 var(--ink);font:400 18px "Archivo Black",sans-serif}
+.steps b{display:block}
+.small{font-size:14px;line-height:1.45}
+code{font:700 14px/1.4 ui-monospace,Menlo,monospace;background:var(--paper);padding:1px 5px;border:2px solid var(--ink)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;position:sticky;top:0;z-index:5;padding:10px 0;background:var(--paper)}
+.filters button{min-height:44px;padding:6px 13px;background:#fff;border:var(--b);box-shadow:3px 3px 0 var(--ink);font:700 15px "Space Grotesk",sans-serif;color:var(--ink);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--ink);color:#fff;box-shadow:3px 3px 0 var(--orange)}
+.filters button:focus-visible,.cp:focus-visible,.back:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media (min-width:700px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}}
+@media (min-width:1000px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.card{display:flex;flex-direction:column;background:#fff;border:var(--b);box-shadow:var(--sh)}
+.card[hidden]{display:none}
+.card:target{box-shadow:6px 6px 0 var(--orange);outline:4px solid var(--yellow)}
+.shot{aspect-ratio:9/16;background:#222;border-bottom:var(--b);overflow:hidden}
+.shot video{display:block;width:100%;height:100%;object-fit:cover}
+.body{display:flex;flex-direction:column;gap:8px;padding:12px;flex:1}
+.body h3{font-size:clamp(17px,4.4vw,21px)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:12px;font-weight:700;padding:1px 8px;border:2px solid var(--ink);background:var(--green)}
+.tag.t{background:var(--pink)}.tag.w{background:var(--yellow)}
+.look{font-size:14px;line-height:1.4}
+.uses{font-size:13px;line-height:1.4}
+.cp{margin-top:auto;min-height:44px;padding:8px 10px;background:var(--yellow);border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);font:700 13px/1.25 "Space Grotesk",sans-serif;color:var(--ink);text-align:left;cursor:pointer}
+.cp:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+@media (max-width:420px){.grid{gap:12px}.body{padding:9px}.look{font-size:13px}.uses{display:none}}
+footer{font-size:13px;line-height:1.5;border-top:var(--b);padding-top:14px}
+@media (prefers-reduced-motion:reduce){.cp:active{transform:none}}
+</style>
+</head>
+<body>
+<main>
+  <section class="top">
+    <a class="back" href="./">&larr; Get the free skill</a>
+    <h1>Every style in the skill.</h1>
+    <p class="lead">64 styles. <b>Watch each one move, then tell Claude its name.</b> If you don't pick, the skill picks for you.</p>
+  </section>
+
+  <section class="box top" aria-labelledby="how">
+    <h2 id="how">How to pick</h2>
+    <ol class="steps">
+      <li><span><b>Watch the styles below.</b><span class="small">Each card plays a short loop when you scroll to it.</span></span></li>
+      <li><span><b>Tap Copy on the one you like.</b><span class="small">It copies a line like <code>Use the Lantern night style.</code></span></span></li>
+      <li><span><b>Paste it when the skill asks which style.</b><span class="small">Or add it to your first message: <code>Make a reel about patience. Use the Lantern night style.</code> You can name 2 styles to compare.</span></span></li>
+    </ol>
+    <p class="small"><b>Picture styles</b> draw your story with scenes, objects and figures. <b>Type styles</b> are built from big words, so pick one only if you want words on screen. These samples show my page's topics. The skill draws your own topic in any style.</p>
+  </section>
+
+  <div class="filters" role="group" aria-label="Show styles">
+    <button type="button" data-f="all" aria-pressed="true">All (64)</button>
+    <button type="button" data-f="pic" aria-pressed="false">Picture (54)</button>
+    <button type="button" data-f="type" aria-pressed="false">Type (10)</button>
+  </div>
+
+  <section class="grid" aria-label="Styles">
+    <article class="card" id="minimal-geometry" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/minimal-geometry.jpg" aria-label="Minimal geometry style, a short loop" width="360" height="640"><source src="media/styles/v/minimal-geometry.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Minimal geometry</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Shapes and one glowing ball on black.</p>
+        <p class="uses"><b>Good for:</b> any abstract idea; calm</p>
+        <button class="cp" type="button" data-say="Use the Minimal geometry style.">Copy: Use the Minimal geometry style.</button>
+      </div>
+    </article>
+    <article class="card" id="hand-drawn" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/hand-drawn.jpg" aria-label="Hand-drawn style, a short loop" width="360" height="640"><source src="media/styles/v/hand-drawn.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Hand-drawn</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Chalk writing and boiling sketches.</p>
+        <p class="uses"><b>Good for:</b> personal, warm, everyday</p>
+        <button class="cp" type="button" data-say="Use the Hand-drawn style.">Copy: Use the Hand-drawn style.</button>
+      </div>
+    </article>
+    <article class="card" id="cinematic" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/cinematic.jpg" aria-label="Cinematic style, a short loop" width="360" height="640"><source src="media/styles/v/cinematic.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Cinematic</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Layered sky, silhouettes, grain.</p>
+        <p class="uses"><b>Good for:</b> the grave, the night, the unseen</p>
+        <button class="cp" type="button" data-say="Use the Cinematic style.">Copy: Use the Cinematic style.</button>
+      </div>
+    </article>
+    <article class="card" id="pastel-cinema" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/pastel-cinema.jpg" aria-label="Pastel cinema style, a short loop" width="360" height="640"><source src="media/styles/v/pastel-cinema.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Pastel cinema</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Soft pastels lit like film: shafts, haze, dust, grain.</p>
+        <p class="uses"><b>Good for:</b> Qur&#x27;an stories in a place, calm reflections</p>
+        <button class="cp" type="button" data-say="Use the Pastel cinema style.">Copy: Use the Pastel cinema style.</button>
+      </div>
+    </article>
+    <article class="card" id="line-art-story" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/line-art-story.jpg" aria-label="Line-art story style, a short loop" width="360" height="640"><source src="media/styles/v/line-art-story.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Line-art story</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Hairline rooms, places and objects, faceless people.</p>
+        <p class="uses"><b>Good for:</b> daily acts, two ways of living, stories set in a place</p>
+        <button class="cp" type="button" data-say="Use the Line-art story style.">Copy: Use the Line-art story style.</button>
+      </div>
+    </article>
+    <article class="card" id="ember-room" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/ember-room.jpg" aria-label="Ember light style, a short loop" width="360" height="640"><source src="media/styles/v/ember-room.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Ember light</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Faceless figures of glowing light in a real 3D world; the figure lights the ground around it.</p>
+        <p class="uses"><b>Good for:</b> a night journey, one lit figure among dim ones, a companion story in any place</p>
+        <button class="cp" type="button" data-say="Use the Ember light style.">Copy: Use the Ember light style.</button>
+      </div>
+    </article>
+    <article class="card" id="lamp-ink" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/lamp-ink.jpg" aria-label="Lamp ink style, a short loop" width="360" height="640"><source src="media/styles/v/lamp-ink.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Lamp ink</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Hand-inked worlds that boil at 8 fps, light from a visible source, gouache and paper grain, handwritten words in the world.</p>
+        <p class="uses"><b>Good for:</b> a desert at dusk, a town at night, a personal moment, hand-lettered numbers</p>
+        <button class="cp" type="button" data-say="Use the Lamp ink style.">Copy: Use the Lamp ink style.</button>
+      </div>
+    </article>
+    <article class="card" id="iso-night" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/iso-night.jpg" aria-label="Iso night style, a short loop" width="360" height="640"><source src="media/styles/v/iso-night.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Iso night</h3>
+        <p class="tags"><span class="tag">Picture style</span><span class="tag w">Still being tuned</span></p>
+        <p class="look">A true isometric night room on a floating slab, solid walls, moonlight, one amber lamp, labels lying flat on the floor.</p>
+        <p class="uses"><b>Good for:</b> one place seen whole, light that changes, a model-on-a-table world</p>
+        <button class="cp" type="button" data-say="Use the Iso night style.">Copy: Use the Iso night style.</button>
+      </div>
+    </article>
+    <article class="card" id="impasto" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/impasto.jpg" aria-label="Impasto style, a short loop" width="360" height="640"><source src="media/styles/v/impasto.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Impasto</h3>
+        <p class="tags"><span class="tag">Picture style</span><span class="tag w">Still being tuned</span></p>
+        <p class="look">A moving oil painting laid with a palette knife, raking light, grey re-laid to colour by the knife.</p>
+        <p class="uses"><b>Good for:</b> one room at one hour, a world that wakes to colour, the one coloured thing</p>
+        <button class="cp" type="button" data-say="Use the Impasto style.">Copy: Use the Impasto style.</button>
+      </div>
+    </article>
+    <article class="card" id="rim-light-stick" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/rim-light-stick.jpg" aria-label="Rim-light stick style, a short loop" width="360" height="640"><source src="media/styles/v/rim-light-stick.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Rim-light stick</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Black stick figures with a glowing edge, lit night sets, giant face close-ups.</p>
+        <p class="uses"><b>Good for:</b> parables, kindness between people, a person who changes</p>
+        <button class="cp" type="button" data-say="Use the Rim-light stick style.">Copy: Use the Rim-light stick style.</button>
+      </div>
+    </article>
+    <article class="card" id="paper-diorama" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/paper-diorama.jpg" aria-label="Paper diorama style, a short loop" width="360" height="640"><source src="media/styles/v/paper-diorama.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Paper diorama</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Stacked paper cut-outs with shadows.</p>
+        <p class="uses"><b>Good for:</b> nature, journeys, the prayers</p>
+        <button class="cp" type="button" data-say="Use the Paper diorama style.">Copy: Use the Paper diorama style.</button>
+      </div>
+    </article>
+    <article class="card" id="riso-print" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/riso-print.jpg" aria-label="Riso print style, a short loop" width="360" height="640"><source src="media/styles/v/riso-print.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Riso print</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Two jittery inks, halftone on cream.</p>
+        <p class="uses"><b>Good for:</b> lists, gratitude, charity</p>
+        <button class="cp" type="button" data-say="Use the Riso print style.">Copy: Use the Riso print style.</button>
+      </div>
+    </article>
+    <article class="card" id="newsprint-collage" data-kind="type">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/newsprint-collage.jpg" aria-label="Newsprint collage style, a short loop" width="360" height="640"><source src="media/styles/v/newsprint-collage.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Newsprint collage</h3>
+        <p class="tags"><span class="tag t">Type style</span></p>
+        <p class="look">Torn scraps, typewriter, ink stamps.</p>
+        <p class="uses"><b>Good for:</b> hooks, warnings, myth vs truth</p>
+        <button class="cp" type="button" data-say="Use the Newsprint collage style.">Copy: Use the Newsprint collage style.</button>
+      </div>
+    </article>
+    <article class="card" id="word-stack" data-kind="type">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/word-stack.jpg" aria-label="Word stack style, a short loop" width="360" height="640"><source src="media/styles/v/word-stack.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Word stack</h3>
+        <p class="tags"><span class="tag t">Type style</span></p>
+        <p class="look">Huge words that rise and swap.</p>
+        <p class="uses"><b>Good for:</b> short sayings, du&#x27;a</p>
+        <button class="cp" type="button" data-say="Use the Word stack style.">Copy: Use the Word stack style.</button>
+      </div>
+    </article>
+    <article class="card" id="pen-stroke-calligraphy" data-kind="type">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/pen-stroke-calligraphy.jpg" aria-label="Pen-stroke calligraphy style, a short loop" width="360" height="640"><source src="media/styles/v/pen-stroke-calligraphy.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Pen-stroke calligraphy</h3>
+        <p class="tags"><span class="tag t">Type style</span></p>
+        <p class="look">Arabic writes itself right to left.</p>
+        <p class="uses"><b>Good for:</b> short Arabic text, names of Allah</p>
+        <button class="cp" type="button" data-say="Use the Pen-stroke calligraphy style.">Copy: Use the Pen-stroke calligraphy style.</button>
+      </div>
+    </article>
+    <article class="card" id="manuscript-page" data-kind="type">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/manuscript-page.jpg" aria-label="Manuscript page style, a short loop" width="360" height="640"><source src="media/styles/v/manuscript-page.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Manuscript page</h3>
+        <p class="tags"><span class="tag t">Type style</span></p>
+        <p class="look">Parchment leaf, seals, split-flap.</p>
+        <p class="uses"><b>Good for:</b> direct hadith quotes</p>
+        <button class="cp" type="button" data-say="Use the Manuscript page style.">Copy: Use the Manuscript page style.</button>
+      </div>
+    </article>
+    <article class="card" id="compass-bloom" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/compass-bloom.jpg" aria-label="Compass bloom style, a short loop" width="360" height="640"><source src="media/styles/v/compass-bloom.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Compass bloom</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">A star pattern built from one circle.</p>
+        <p class="uses"><b>Good for:</b> tawheed, order, step lists</p>
+        <button class="cp" type="button" data-say="Use the Compass bloom style.">Copy: Use the Compass bloom style.</button>
+      </div>
+    </article>
+    <article class="card" id="gold-vine" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/gold-vine.jpg" aria-label="Gold vine style, a short loop" width="360" height="640"><source src="media/styles/v/gold-vine.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Gold vine</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Gold vines and an illuminated border.</p>
+        <p class="uses"><b>Good for:</b> mercy, dhikr, growth of faith</p>
+        <button class="cp" type="button" data-say="Use the Gold vine style.">Copy: Use the Gold vine style.</button>
+      </div>
+    </article>
+    <article class="card" id="lattice-light" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/lattice-light.jpg" aria-label="Lattice light style, a short loop" width="360" height="640"><source src="media/styles/v/lattice-light.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Lattice light</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Sun through a lattice onto plaster.</p>
+        <p class="uses"><b>Good for:</b> light after darkness, guidance</p>
+        <button class="cp" type="button" data-say="Use the Lattice light style.">Copy: Use the Lattice light style.</button>
+      </div>
+    </article>
+    <article class="card" id="dot-ledger" data-kind="type">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/dot-ledger.jpg" aria-label="Dot ledger style, a short loop" width="360" height="640"><source src="media/styles/v/dot-ledger.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Dot ledger</h3>
+        <p class="tags"><span class="tag t">Type style</span></p>
+        <p class="look">A grid of dots and one counter.</p>
+        <p class="uses"><b>Good for:</b> any hadith with a count or days</p>
+        <button class="cp" type="button" data-say="Use the Dot ledger style.">Copy: Use the Dot ledger style.</button>
+      </div>
+    </article>
+    <article class="card" id="flat-vector" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/flat-vector.jpg" aria-label="Flat vector style, a short loop" width="360" height="640"><source src="media/styles/v/flat-vector.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Flat vector</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Rounded flat shapes, faceless figures.</p>
+        <p class="uses"><b>Good for:</b> abstract cause and effect</p>
+        <button class="cp" type="button" data-say="Use the Flat vector style.">Copy: Use the Flat vector style.</button>
+      </div>
+    </article>
+    <article class="card" id="blueprint" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/blueprint.jpg" aria-label="Blueprint style, a short loop" width="360" height="640"><source src="media/styles/v/blueprint.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Blueprint</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">A technical drawing that draws itself.</p>
+        <p class="uses"><b>Good for:</b> structure, rituals in steps</p>
+        <button class="cp" type="button" data-say="Use the Blueprint style.">Copy: Use the Blueprint style.</button>
+      </div>
+    </article>
+    <article class="card" id="ink-in-water" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/ink-in-water.jpg" aria-label="Ink in water style, a short loop" width="360" height="640"><source src="media/styles/v/ink-in-water.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Ink in water</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Dye blooming in a dark pool.</p>
+        <p class="uses"><b>Good for:</b> something small that spreads</p>
+        <button class="cp" type="button" data-say="Use the Ink in water style.">Copy: Use the Ink in water style.</button>
+      </div>
+    </article>
+    <article class="card" id="rain-and-light" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/rain-and-light.jpg" aria-label="Rain and light style, a short loop" width="360" height="640"><source src="media/styles/v/rain-and-light.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Rain and light</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Ripples on dark water, moving light.</p>
+        <p class="uses"><b>Good for:</b> mercy, rain, prayer times</p>
+        <button class="cp" type="button" data-say="Use the Rain and light style.">Copy: Use the Rain and light style.</button>
+      </div>
+    </article>
+    <article class="card" id="pixel-quest" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/pixel-quest.jpg" aria-label="Pixel quest style, a short loop" width="360" height="640"><source src="media/styles/v/pixel-quest.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Pixel quest</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">8-bit screen, bars and streaks.</p>
+        <p class="uses"><b>Good for:</b> streaks, a deeds list</p>
+        <button class="cp" type="button" data-say="Use the Pixel quest style.">Copy: Use the Pixel quest style.</button>
+      </div>
+    </article>
+    <article class="card" id="retro-os" data-kind="type">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/retro-os.jpg" aria-label="Retro OS style, a short loop" width="360" height="640"><source src="media/styles/v/retro-os.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Retro OS</h3>
+        <p class="tags"><span class="tag t">Type style</span></p>
+        <p class="look">Old desktop windows and progress bars.</p>
+        <p class="uses"><b>Good for:</b> screen time, notifications vs salah</p>
+        <button class="cp" type="button" data-say="Use the Retro OS style.">Copy: Use the Retro OS style.</button>
+      </div>
+    </article>
+    <article class="card" id="watercolour-bloom" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/watercolour-bloom.jpg" aria-label="Watercolour bloom style, a short loop" width="360" height="640"><source src="media/styles/v/watercolour-bloom.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Watercolour bloom</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Paint washes bleed, flowers open, plum ink.</p>
+        <p class="uses"><b>Good for:</b> mercy, hope after hardship, gentle reminders</p>
+        <button class="cp" type="button" data-say="Use the Watercolour bloom style.">Copy: Use the Watercolour bloom style.</button>
+      </div>
+    </article>
+    <article class="card" id="pressed-flower-journal" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/pressed-flower-journal.jpg" aria-label="Pressed-flower journal style, a short loop" width="360" height="640"><source src="media/styles/v/pressed-flower-journal.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Pressed-flower journal</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Dotted page, washi tape, handwriting, pressed flower.</p>
+        <p class="uses"><b>Good for:</b> small human stories, gentle everyday reminders</p>
+        <button class="cp" type="button" data-say="Use the Pressed-flower journal style.">Copy: Use the Pressed-flower journal style.</button>
+      </div>
+    </article>
+    <article class="card" id="dreamy-aura" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/dreamy-aura.jpg" aria-label="Dreamy aura style, a short loop" width="360" height="640"><source src="media/styles/v/dreamy-aura.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Dreamy aura</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Blurred pastel blobs, glass card, serif.</p>
+        <p class="uses"><b>Good for:</b> peace of heart, dhikr, states of mind</p>
+        <button class="cp" type="button" data-say="Use the Dreamy aura style.">Copy: Use the Dreamy aura style.</button>
+      </div>
+    </article>
+    <article class="card" id="stained-glass" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/stained-glass.jpg" aria-label="Stained glass style, a short loop" width="360" height="640"><source src="media/styles/v/stained-glass.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Stained glass</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Lead-lined panes lit by a climbing sun.</p>
+        <p class="uses"><b>Good for:</b> light after darkness, hardship and ease</p>
+        <button class="cp" type="button" data-say="Use the Stained glass style.">Copy: Use the Stained glass style.</button>
+      </div>
+    </article>
+    <article class="card" id="zellige-tile" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/zellige-tile.jpg" aria-label="Zellige tile style, a short loop" width="360" height="640"><source src="media/styles/v/zellige-tile.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Zellige tile</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Glazed star tiles click into place.</p>
+        <p class="uses"><b>Good for:</b> care, craft, order, built piece by piece</p>
+        <button class="cp" type="button" data-say="Use the Zellige tile style.">Copy: Use the Zellige tile style.</button>
+      </div>
+    </article>
+    <article class="card" id="cyanotype" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/cyanotype.jpg" aria-label="Cyanotype style, a short loop" width="360" height="640"><source src="media/styles/v/cyanotype.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Cyanotype</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Sun-printed objects, white on Prussian blue.</p>
+        <p class="uses"><b>Good for:</b> remembrance, what stays, quiet light</p>
+        <button class="cp" type="button" data-say="Use the Cyanotype style.">Copy: Use the Cyanotype style.</button>
+      </div>
+    </article>
+    <article class="card" id="swiss-grid-poster" data-kind="type">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/swiss-grid-poster.jpg" aria-label="Swiss grid poster style, a short loop" width="360" height="640"><source src="media/styles/v/swiss-grid-poster.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Swiss grid poster</h3>
+        <p class="tags"><span class="tag t">Type style</span></p>
+        <p class="look">Bold sans, primary shapes locking to a grid.</p>
+        <p class="uses"><b>Good for:</b> pairs and contrasts, hardship and ease</p>
+        <button class="cp" type="button" data-say="Use the Swiss grid poster style.">Copy: Use the Swiss grid poster style.</button>
+      </div>
+    </article>
+    <article class="card" id="editorial-spread" data-kind="type">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/editorial-spread.jpg" aria-label="Editorial spread style, a short loop" width="360" height="640"><source src="media/styles/v/editorial-spread.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Editorial spread</h3>
+        <p class="tags"><span class="tag t">Type style</span></p>
+        <p class="look">Beige magazine page, Didone, page turn.</p>
+        <p class="uses"><b>Good for:</b> calm reflective verses, remembrance, patience</p>
+        <button class="cp" type="button" data-say="Use the Editorial spread style.">Copy: Use the Editorial spread style.</button>
+      </div>
+    </article>
+    <article class="card" id="matisse-cutouts" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/matisse-cutouts.jpg" aria-label="Matisse cut-outs style, a short loop" width="360" height="640"><source src="media/styles/v/matisse-cutouts.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Matisse cut-outs</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Bold paper shapes snipped and dropped.</p>
+        <p class="uses"><b>Good for:</b> gentle instructions, mercy, kindness</p>
+        <button class="cp" type="button" data-say="Use the Matisse cut-outs style.">Copy: Use the Matisse cut-outs style.</button>
+      </div>
+    </article>
+    <article class="card" id="lantern-night" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/lantern-night.jpg" aria-label="Lantern night style, a short loop" width="360" height="640"><source src="media/styles/v/lantern-night.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Lantern night</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Warm lantern, bokeh, moths of light.</p>
+        <p class="uses"><b>Good for:</b> comfort, a small light in the dark</p>
+        <button class="cp" type="button" data-say="Use the Lantern night style.">Copy: Use the Lantern night style.</button>
+      </div>
+    </article>
+    <article class="card" id="sumi-e-wash" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/sumi-e-wash.jpg" aria-label="Sumi-e wash style, a short loop" width="360" height="640"><source src="media/styles/v/sumi-e-wash.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Sumi-e wash</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Ink on rice paper, brush washes.</p>
+        <p class="uses"><b>Good for:</b> gentleness, restraint, one careful act</p>
+        <button class="cp" type="button" data-say="Use the Sumi-e wash style.">Copy: Use the Sumi-e wash style.</button>
+      </div>
+    </article>
+    <article class="card" id="moon-phases" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/moon-phases.jpg" aria-label="Moon phases style, a short loop" width="360" height="640"><source src="media/styles/v/moon-phases.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Moon phases</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Moon waxing, phase row, gold orbit.</p>
+        <p class="uses"><b>Good for:</b> Hijri months, patience, hardship then ease</p>
+        <button class="cp" type="button" data-say="Use the Moon phases style.">Copy: Use the Moon phases style.</button>
+      </div>
+    </article>
+    <article class="card" id="qalam-sketch" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/qalam-sketch.jpg" aria-label="Qalam sketch style, a short loop" width="360" height="640"><source src="media/styles/v/qalam-sketch.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Qalam sketch</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">A reed pen sketches one scene that keeps growing.</p>
+        <p class="uses"><b>Good for:</b> before and after in one place, hardship then ease</p>
+        <button class="cp" type="button" data-say="Use the Qalam sketch style.">Copy: Use the Qalam sketch style.</button>
+      </div>
+    </article>
+    <article class="card" id="chapter-cards" data-kind="type">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/chapter-cards.jpg" aria-label="Chapter cards style, a short loop" width="360" height="640"><source src="media/styles/v/chapter-cards.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Chapter cards</h3>
+        <p class="tags"><span class="tag t">Type style</span></p>
+        <p class="look">Bead thread, one card per layer, recap row.</p>
+        <p class="uses"><b>Good for:</b> one thing with several meanings, &quot;3 signs of&quot;</p>
+        <button class="cp" type="button" data-say="Use the Chapter cards style.">Copy: Use the Chapter cards style.</button>
+      </div>
+    </article>
+    <article class="card" id="watercolour-sketchbook" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/watercolour-sketchbook.jpg" aria-label="Watercolour sketchbook style, a short loop" width="360" height="640"><source src="media/styles/v/watercolour-sketchbook.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Watercolour sketchbook</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Pencil under washes, pooled edges, camera pans the sheet.</p>
+        <p class="uses"><b>Good for:</b> restless to calm, remembrance</p>
+        <button class="cp" type="button" data-say="Use the Watercolour sketchbook style.">Copy: Use the Watercolour sketchbook style.</button>
+      </div>
+    </article>
+    <article class="card" id="chalkboard-lesson" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/chalkboard-lesson.jpg" aria-label="Chalkboard lesson style, a short loop" width="360" height="640"><source src="media/styles/v/chalkboard-lesson.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Chalkboard lesson</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Dusty chalk on green slate, eraser ghosts.</p>
+        <p class="uses"><b>Good for:</b> a lesson, comparisons, small deeds</p>
+        <button class="cp" type="button" data-say="Use the Chalkboard lesson style.">Copy: Use the Chalkboard lesson style.</button>
+      </div>
+    </article>
+    <article class="card" id="napkin-sketch" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/napkin-sketch.jpg" aria-label="Napkin sketch style, a short loop" width="360" height="640"><source src="media/styles/v/napkin-sketch.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Napkin sketch</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Sharpie on a crumpled napkin, red circles.</p>
+        <p class="uses"><b>Good for:</b> a plan vs the truth, myth vs fact</p>
+        <button class="cp" type="button" data-say="Use the Napkin sketch style.">Copy: Use the Napkin sketch style.</button>
+      </div>
+    </article>
+    <article class="card" id="graphite-sketchbook" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/graphite-sketchbook.jpg" aria-label="Graphite sketchbook style, a short loop" width="360" height="640"><source src="media/styles/v/graphite-sketchbook.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Graphite sketchbook</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Construction lines, hatching, smudge, eraser lights.</p>
+        <p class="uses"><b>Good for:</b> slow care, one careful act</p>
+        <button class="cp" type="button" data-say="Use the Graphite sketchbook style.">Copy: Use the Graphite sketchbook style.</button>
+      </div>
+    </article>
+    <article class="card" id="linocut" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/linocut.jpg" aria-label="Linocut style, a short loop" width="360" height="640"><source src="media/styles/v/linocut.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Linocut</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Carved black and red relief print, two proofs.</p>
+        <p class="uses"><b>Good for:</b> strong short sayings, repetition</p>
+        <button class="cp" type="button" data-say="Use the Linocut style.">Copy: Use the Linocut style.</button>
+      </div>
+    </article>
+    <article class="card" id="origami" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/origami.jpg" aria-label="Origami style, a short loop" width="360" height="640"><source src="media/styles/v/origami.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Origami</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Folded paper facets on a studio sweep.</p>
+        <p class="uses"><b>Good for:</b> change, a flat thing given purpose</p>
+        <button class="cp" type="button" data-say="Use the Origami style.">Copy: Use the Origami style.</button>
+      </div>
+    </article>
+    <article class="card" id="papercraft-kit" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/papercraft-kit.jpg" aria-label="Papercraft kit style, a short loop" width="360" height="640"><source src="media/styles/v/papercraft-kit.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Papercraft kit</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Printed cardstock net folds into an object on a mat.</p>
+        <p class="uses"><b>Good for:</b> building, light inside, objects</p>
+        <button class="cp" type="button" data-say="Use the Papercraft kit style.">Copy: Use the Papercraft kit style.</button>
+      </div>
+    </article>
+    <article class="card" id="essay-collage" data-kind="type">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/essay-collage.jpg" aria-label="Essay collage style, a short loop" width="360" height="640"><source src="media/styles/v/essay-collage.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Essay collage</h3>
+        <p class="tags"><span class="tag t">Type style</span></p>
+        <p class="look">Halftone prints, torn borders, clippings, highlighter.</p>
+        <p class="uses"><b>Good for:</b> stories, souls and ties, history</p>
+        <button class="cp" type="button" data-say="Use the Essay collage style.">Copy: Use the Essay collage style.</button>
+      </div>
+    </article>
+    <article class="card" id="nouveau-card" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/nouveau-card.jpg" aria-label="Nouveau card style, a short loop" width="360" height="640"><source src="media/styles/v/nouveau-card.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Nouveau card</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Gold-foil art-nouveau card on velvet (never tarot).</p>
+        <p class="uses"><b>Good for:</b> one verse framed, a lamp, a flower</p>
+        <button class="cp" type="button" data-say="Use the Nouveau card style.">Copy: Use the Nouveau card style.</button>
+      </div>
+    </article>
+    <article class="card" id="art-deco-foil" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/art-deco-foil.jpg" aria-label="Art deco foil style, a short loop" width="360" height="640"><source src="media/styles/v/art-deco-foil.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Art deco foil</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Black lacquer, stamped gold, sunburst arches.</p>
+        <p class="uses"><b>Good for:</b> weight, majesty, hardship and ease</p>
+        <button class="cp" type="button" data-say="Use the Art deco foil style.">Copy: Use the Art deco foil style.</button>
+      </div>
+    </article>
+    <article class="card" id="botanical-plate" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/botanical-plate.jpg" aria-label="Botanical plate style, a short loop" width="360" height="640"><source src="media/styles/v/botanical-plate.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Botanical plate</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Engraved plate with watercolour tints.</p>
+        <p class="uses"><b>Good for:</b> plants of the Qur&#x27;an, growth by days</p>
+        <button class="cp" type="button" data-say="Use the Botanical plate style.">Copy: Use the Botanical plate style.</button>
+      </div>
+    </article>
+    <article class="card" id="star-chart" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/star-chart.jpg" aria-label="Star chart style, a short loop" width="360" height="640"><source src="media/styles/v/star-chart.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Star chart</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Nebula sky, gold degree ring, dotted orbits.</p>
+        <p class="uses"><b>Good for:</b> souls, night, the heavens</p>
+        <button class="cp" type="button" data-say="Use the Star chart style.">Copy: Use the Star chart style.</button>
+      </div>
+    </article>
+    <article class="card" id="deep-sea-glow" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/deep-sea-glow.jpg" aria-label="Deep sea glow style, a short loop" width="360" height="640"><source src="media/styles/v/deep-sea-glow.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Deep sea glow</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Black water, marine snow, living light.</p>
+        <p class="uses"><b>Good for:</b> light in darkness, sinking then hope</p>
+        <button class="cp" type="button" data-say="Use the Deep sea glow style.">Copy: Use the Deep sea glow style.</button>
+      </div>
+    </article>
+    <article class="card" id="flow-field" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/flow-field.jpg" aria-label="Flow field style, a short loop" width="360" height="640"><source src="media/styles/v/flow-field.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Flow field</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Thousands of hairlines around an unseen core.</p>
+        <p class="uses"><b>Good for:</b> gentleness, order, the unseen</p>
+        <button class="cp" type="button" data-say="Use the Flow field style.">Copy: Use the Flow field style.</button>
+      </div>
+    </article>
+    <article class="card" id="ridgeline" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/ridgeline.jpg" aria-label="Ridgeline style, a short loop" width="360" height="640"><source src="media/styles/v/ridgeline.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Ridgeline</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Stacked white pulse traces on black.</p>
+        <p class="uses"><b>Good for:</b> the heart, remembrance, calm after racing</p>
+        <button class="cp" type="button" data-say="Use the Ridgeline style.">Copy: Use the Ridgeline style.</button>
+      </div>
+    </article>
+    <article class="card" id="isometric-pastel" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/isometric-pastel.jpg" aria-label="Isometric pastel style, a short loop" width="360" height="640"><source src="media/styles/v/isometric-pastel.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Isometric pastel</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">True 30° iso blocks.</p>
+        <p class="uses"><b>Good for:</b> steps, routines, small deeds over days</p>
+        <button class="cp" type="button" data-say="Use the Isometric pastel style.">Copy: Use the Isometric pastel style.</button>
+      </div>
+    </article>
+    <article class="card" id="voxel-diorama" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/voxel-diorama.jpg" aria-label="Voxel diorama style, a short loop" width="360" height="640"><source src="media/styles/v/voxel-diorama.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Voxel diorama</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Floating voxel island builds itself.</p>
+        <p class="uses"><b>Good for:</b> a place of rest, a masjid, building</p>
+        <button class="cp" type="button" data-say="Use the Voxel diorama style.">Copy: Use the Voxel diorama style.</button>
+      </div>
+    </article>
+    <article class="card" id="low-poly" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/low-poly.jpg" aria-label="Low-poly style, a short loop" width="360" height="640"><source src="media/styles/v/low-poly.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Low-poly</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Faceted terrain, fog, camera flies a valley.</p>
+        <p class="uses"><b>Good for:</b> journeys, hardship then ease</p>
+        <button class="cp" type="button" data-say="Use the Low-poly style.">Copy: Use the Low-poly style.</button>
+      </div>
+    </article>
+    <article class="card" id="low-poly-birds" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/low-poly-birds.jpg" aria-label="Low-poly birds style, a short loop" width="360" height="640"><source src="media/styles/v/low-poly-birds.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Low-poly birds</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Low-poly world with posable birds, a seasonal tree, rain and snow.</p>
+        <p class="uses"><b>Good for:</b> parents and children, care, seasons of life</p>
+        <button class="cp" type="button" data-say="Use the Low-poly birds style.">Copy: Use the Low-poly birds style.</button>
+      </div>
+    </article>
+    <article class="card" id="frosted-glass" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/frosted-glass.jpg" aria-label="Frosted glass style, a short loop" width="360" height="640"><source src="media/styles/v/frosted-glass.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Frosted glass</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">3D glass panes blurring orbs.</p>
+        <p class="uses"><b>Good for:</b> clarity after blur, hardship and ease</p>
+        <button class="cp" type="button" data-say="Use the Frosted glass style.">Copy: Use the Frosted glass style.</button>
+      </div>
+    </article>
+    <article class="card" id="wireframe-terrain" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/wireframe-terrain.jpg" aria-label="Wireframe terrain style, a short loop" width="360" height="640"><source src="media/styles/v/wireframe-terrain.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Wireframe terrain</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Hidden-line mesh valley at night.</p>
+        <p class="uses"><b>Good for:</b> journeys, consistency, the night road</p>
+        <button class="cp" type="button" data-say="Use the Wireframe terrain style.">Copy: Use the Wireframe terrain style.</button>
+      </div>
+    </article>
+    <article class="card" id="growing-island" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/growing-island.jpg" aria-label="Growing island style, a short loop" width="360" height="640"><source src="media/styles/v/growing-island.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Growing island</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">Pastel iso island builds itself on a clock, lights at dusk.</p>
+        <p class="uses"><b>Good for:</b> small deeds that build a place, a community growing</p>
+        <button class="cp" type="button" data-say="Use the Growing island style.">Copy: Use the Growing island style.</button>
+      </div>
+    </article>
+    <article class="card" id="time-road" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/time-road.jpg" aria-label="Time road style, a short loop" width="360" height="640"><source src="media/styles/v/time-road.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>Time road</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">One road climbs through eras, the same lamp in every window.</p>
+        <p class="uses"><b>Good for:</b> the same act over years, then vs now, a life passing</p>
+        <button class="cp" type="button" data-say="Use the Time road style.">Copy: Use the Time road style.</button>
+      </div>
+    </article>
+    <article class="card" id="one-line" data-kind="pic">
+      <div class="shot"><video muted loop playsinline preload="none" poster="media/styles/p/one-line.jpg" aria-label="One line style, a short loop" width="360" height="640"><source src="media/styles/v/one-line.mp4" type="video/mp4"></video></div>
+      <div class="body">
+        <h3>One line</h3>
+        <p class="tags"><span class="tag">Picture style</span></p>
+        <p class="look">One glowing line that never lifts, turning into the next thing.</p>
+        <p class="uses"><b>Good for:</b> one thing becoming the next, one deed through a life</p>
+        <button class="cp" type="button" data-say="Use the One line style.">Copy: Use the One line style.</button>
+      </div>
+    </article>
+  </section>
+
+  <footer>
+    <p>Free from <a href="https://www.instagram.com/barakahraaz/" rel="noopener">@barakahraaz</a> on Instagram. Not for sale.</p>
+    <p class="small">Claude is made by Anthropic. This skill is not made by or linked to Anthropic.</p>
+  </footer>
+</main>
+<script>
+(()=>{
+const vids=[...document.querySelectorAll('.shot video')];
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!still&&'IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(x=>{const v=x.target;
+    if(x.isIntersecting){if(v.preload!=='auto')v.preload='auto';v.play().catch(()=>{})}else v.pause()}),{threshold:.35});
+  vids.forEach(v=>io.observe(v));
+}else vids.forEach(v=>{v.controls=true});
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.filters button').forEach(o=>o.setAttribute('aria-pressed',o===b));
+  const f=b.dataset.f;document.querySelectorAll('.card').forEach(c=>{c.hidden=!(f==='all'||c.dataset.kind===f)});
+}));
+document.querySelectorAll('.cp').forEach(b=>b.addEventListener('click',async()=>{
+  const t=b.dataset.say,L=b.textContent;let ok=false;
+  try{await navigator.clipboard.writeText(t);ok=true}catch(e){}
+  b.textContent=ok?'Copied! Paste it in Claude':t;setTimeout(()=>{b.textContent=L},3000);
+}));
+})();
+</script>
+</body>
+</html>

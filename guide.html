@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Setup Guide · @barakahraaz</title>
+<meta name="description" content="Open the original Reel Skill setup guide.">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111;--paper:#fff4e0;--yellow:#ffd23f;--green:#3bceac;--b:3px solid var(--ink);--sh:5px 5px 0 var(--ink)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:500 16px/1.5 "Space Grotesk",system-ui,sans-serif}
+main{max-width:1120px;margin:0 auto;padding:22px 16px 40px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+h1{font:400 clamp(34px,7vw,54px)/1.02 "Archivo Black",sans-serif;margin:0}
+nav{display:flex;gap:10px;flex-wrap:wrap}
+a.button{display:inline-flex;align-items:center;justify-content:center;padding:9px 14px;border:var(--b);box-shadow:3px 3px 0 var(--ink);background:#fff;color:var(--ink);font-weight:700;text-decoration:none}
+a.button.primary{background:var(--green)}
+.panel{border:var(--b);box-shadow:var(--sh);background:#fff;padding:16px;margin-bottom:18px}
+p{margin:0 0 10px}
+.viewer{height:min(78vh,1000px);min-height:560px;border:var(--b);background:#fff}
+iframe{display:block;width:100%;height:100%;border:0}
+.small{font-size:13px;color:#444}
+@media(max-width:600px){header{align-items:flex-start}.viewer{height:72vh;min-height:480px}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div><h1>Setup Guide</h1><p>Original Reel Skill setup instructions</p></div>
+    <nav aria-label="Site navigation">
+      <a class="button" href="index.html">← Home</a>
+      <a class="button" href="styles/">Style Library →</a>
+      <a class="button primary" href="setup-guide.pdf" download>Download PDF ↓</a>
+    </nav>
+  </header>
+  <section class="panel">
+    <p><strong>Original 20-page guide.</strong> This page displays the PDF supplied in the project. You can also download a Markdown version for AI-agent workflows.</p>
+    <a class="button" href="setup-guide.md" download>Download Markdown guide ↓</a>
+  </section>
+  <section class="viewer" aria-label="Embedded setup guide">
+    <iframe src="setup-guide.pdf" title="Reel Skill Setup Guide PDF"></iframe>
+  </section>
+  <p class="small" style="margin-top:14px">The guide and skill package are attributed to @barakahraaz. This local website package is a reference/reproduction, not an official Anthropic product.</p>
+</main>
+</body>
+</html>
